@@ -6,7 +6,7 @@
 
 Turn a target search query into a content brief, a publish-ready draft, or an on-page audit with evidence and prioritized fixes. Use it as an agent skill or as a standalone prompt.
 
-**Created and maintained by [Hammad Hussain](https://github.com/hammadfidasial).**
+**Created and maintained by [Hammad Hussain](https://hammadfidasial.github.io/#about).** [GitHub profile](https://github.com/hammadfidasial)
 
 [Download source ZIP](https://github.com/hammadfidasial/seo-content-writing-playbook/archive/refs/heads/main.zip) · [Full setup guide](USAGE.md) · [Open the skill](.agents/skills/seo-content-writing-playbook/SKILL.md) · [MIT License](LICENSE)
 

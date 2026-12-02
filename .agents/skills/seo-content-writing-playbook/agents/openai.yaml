@@ -1,0 +1,14 @@
+interface:
+  display_name: SEO Content Writing Playbook
+  short_description: Research, write, and audit SEO content
+  default_prompt: Use $seo-content-writing-playbook to research a target keyword and turn it into an
+    SEO content brief.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

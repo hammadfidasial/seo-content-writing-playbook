@@ -45,6 +45,15 @@ Add your page URL or draft, audience, target market, language, and desired resul
 | [Setup guide](USAGE.md) | Installation, invocation, sample inputs, and troubleshooting. |
 | [Portable prompt](PORTABLE-PROMPT.md) | A self-contained version for chat interfaces and manual use. |
 
+
+## Explore more skills
+
+[Browse Hammad Hussain’s skill collection](https://hammadfidasial.github.io/#open-source-skills) · [GitHub profile](https://github.com/hammadfidasial)
+
+- [Claude Web Design Stack](https://github.com/hammadfidasial/claude-web-design-stack-skill#readme) — Build a site with Claude Code and check desktop and mobile layouts with Playwright.
+- [Desktop App Builder](https://github.com/hammadfidasial/desktop-app-builder-skill#readme) — Build, test, and package an Electron app for Windows, macOS, or Linux.
+- [Zero-Cost Job Automation Skill](https://github.com/hammadfidasial/zero-cost-job-automation-skill#readme) — Set up a Google Sheets job tracker and prepare Gmail drafts and portal application kits for review.
+
 ## License
 
 Free to use, modify, and redistribute, including for commercial projects. Keep the copyright and license notice with copies or substantial portions of the playbook. [MIT License](LICENSE)
